@@ -1,0 +1,1150 @@
+:root {
+    --color-primary: #000000;
+    --color-secondary: #ffffff;
+
+    --color-background: #ffffff;
+    --color-hero-bg: #f2f0f1;
+    --color-card-bg: #f0f0f0;
+
+    --color-text: #000000;
+    --color-text-light: #666666;
+    --color-text-muted: #999999;
+
+    --color-border: #e6e6e6;
+    --color-border-dark: #000000;
+
+    --color-success: #00a650;
+    --color-sale: #ff3333;
+    --font-primary: Arial, Helvetica, sans-serif;
+
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+    --font-weight-black: 900;
+
+    --font-xs: 11px;
+    --font-sm: 12px;
+    --font-md: 14px;
+    --font-base: 16px;
+    --font-lg: 18px;
+    --font-xl: 20px;
+    --font-2xl: 24px;
+    --font-3xl: 32px;
+    --font-4xl: 40px;
+    --font-5xl: 48px;
+
+    --heading-main: 48px;
+    --heading-section: 28px;
+    --heading-card: 16px;
+
+    --radius-xs: 4px;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 20px;
+    --radius-2xl: 30px;
+    --radius-round: 50%;
+
+    --button-height: 44px;
+    --button-radius: 24px;
+    --button-padding-x: 32px;
+
+    --button-bg: #000000;
+    --button-text: #ffffff;
+
+    --container-width: 1240px;
+    --container-padding: 20px;
+
+    --product-card-bg: #f0f0f0;
+    --product-card-radius: 10px;
+
+    --product-image-height: 300px;
+
+    --product-title-size: 14px;
+    --product-price-size: 16px;
+
+
+    /* SPACING */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-7: 32px;
+    --space-8: 40px;
+    --space-9: 48px;
+    --space-10: 64px;
+
+
+    /* SHADOW */
+    --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.10);
+
+
+    /* TRANSITION */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+}
+
+
+/* =========================================================
+   2. GLOBAL
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-primary);
+    color: var(--color-text);
+    background: var(--color-background);
+}
+
+
+/* =========================================================
+   3. CONTAINER
+   ========================================================= */
+
+.container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 var(--container-padding);
+}
+
+
+/* =========================================================
+   4. SECTION TITLE
+   ========================================================= */
+
+.section-title {
+    font-size: var(--heading-section);
+    font-weight: var(--font-weight-bold);
+    line-height: 1.2;
+
+    text-align: center;
+    text-transform: uppercase;
+
+    margin-bottom: var(--space-7);
+}
+
+
+/* =========================================================
+   5. HERO SECTION
+   ========================================================= */
+
+.hero {
+    background: var(--color-hero-bg);
+}
+
+.hero-title {
+    font-size: var(--heading-main);
+    font-weight: var(--font-weight-black);
+
+    line-height: 0.95;
+
+    text-transform: uppercase;
+}
+
+.hero-text {
+    font-size: var(--font-md);
+    line-height: 1.5;
+
+    color: var(--color-text-light);
+}
+
+.hero-button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: var(--button-height);
+
+    padding: 0 var(--button-padding-x);
+
+    color: var(--button-text);
+    background: var(--button-bg);
+
+    border: none;
+    border-radius: var(--button-radius);
+
+    font-size: var(--font-md);
+    font-weight: var(--font-weight-semibold);
+
+    cursor: pointer;
+
+    transition: var(--transition-normal);
+}
+
+.hero-button:hover {
+    opacity: 0.8;
+}
+
+
+/* =========================================================
+   6. STATISTICS
+   ========================================================= */
+
+.stats {
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--space-7);
+}
+
+.stat-number {
+    font-size: var(--font-2xl);
+    font-weight: var(--font-weight-bold);
+}
+
+.stat-text {
+    font-size: var(--font-xs);
+    color: var(--color-text-light);
+}
+
+
+/* =========================================================
+   7. BRAND STRIP
+   ========================================================= */
+
+.brand-strip {
+    background: var(--color-primary);
+    color: var(--color-secondary);
+}
+
+.brand-name {
+    color: var(--color-secondary);
+
+    font-size: var(--font-xl);
+    font-weight: var(--font-weight-bold);
+}
+
+
+/* =========================================================
+   8. PRODUCT GRID
+   ========================================================= */
+
+.product-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: var(--space-4);
+}
+
+
+/* =========================================================
+   9. PRODUCT CARD
+   ========================================================= */
+
+.product-card {
+    background: var(--color-background);
+
+    overflow: hidden;
+}
+
+.product-image {
+    width: 100%;
+    height: var(--product-image-height);
+
+    background: var(--product-card-bg);
+
+    border-radius: var(--product-card-radius);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition: var(--transition-normal);
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.03);
+}
+
+
+/* =========================================================
+   10. PRODUCT INFORMATION
+   ========================================================= */
+
+.product-name {
+    margin-top: var(--space-3);
+
+    font-size: var(--product-title-size);
+    font-weight: var(--font-weight-medium);
+}
+
+.product-rating {
+    margin-top: var(--space-1);
+
+    font-size: var(--font-sm);
+}
+
+.product-price {
+    margin-top: var(--space-2);
+
+    font-size: var(--product-price-size);
+    font-weight: var(--font-weight-bold);
+}
+
+
+/* =========================================================
+   11. OLD PRICE
+   ========================================================= */
+
+.old-price {
+    color: var(--color-text-muted);
+
+    text-decoration: line-through;
+
+    margin-left: var(--space-2);
+}
+
+
+/* =========================================================
+   12. SALE PRICE
+   ========================================================= */
+
+.sale-price {
+    color: var(--color-sale);
+
+    font-weight: var(--font-weight-semibold);
+}
+
+
+/* =========================================================
+   13. SALE BADGE
+   ========================================================= */
+
+.sale-badge {
+    display: inline-flex;
+
+    padding: 3px 8px;
+
+    color: var(--color-sale);
+    background: #ffe5e5;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+    font-weight: var(--font-weight-semibold);
+}
+
+
+/* =========================================================
+   14. VIEW ALL BUTTON
+   ========================================================= */
+
+.view-all {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 120px;
+    height: 40px;
+
+    margin: var(--space-7) auto 0;
+
+    border: 1px solid var(--color-border);
+
+    border-radius: var(--button-radius);
+
+    color: var(--color-text);
+    background: var(--color-background);
+
+    font-size: var(--font-sm);
+    font-weight: var(--font-weight-medium);
+
+    cursor: pointer;
+
+    transition: var(--transition-normal);
+}
+
+.view-all:hover {
+    background: var(--color-primary);
+    color: var(--color-secondary);
+}
+
+
+/* =========================================================
+   15. BROWSE BY DRESS STYLE
+   ========================================================= */
+
+.dress-style-section {
+    padding: 64px 0;
+}
+
+.dress-style {
+    width: 100%;
+
+    padding: 40px;
+
+    background: var(--color-card-bg);
+
+    border-radius: var(--radius-xl);
+}
+
+.dress-style-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1.2fr;
+
+    grid-template-rows: repeat(2, 1fr);
+
+    gap: 16px;
+}
+
+.dress-style-card {
+    position: relative;
+
+    height: 220px;
+
+    overflow: hidden;
+
+    background: var(--color-secondary);
+
+    border-radius: var(--radius-md);
+}
+
+.dress-style-card img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.dress-style-card:first-child {
+    grid-row: 1;
+    grid-column: 1;
+}
+
+.dress-style-card:nth-child(2) {
+    grid-row: 1;
+    grid-column: 2;
+}
+
+.dress-style-card:nth-child(3) {
+    grid-row: 2;
+    grid-column: 1;
+}
+
+.dress-style-card:nth-child(4) {
+    grid-row: 2;
+    grid-column: 2;
+}
+
+.dress-style-title {
+    position: absolute;
+
+    top: 18px;
+    left: 20px;
+
+    margin: 0;
+
+    font-size: 18px;
+
+    font-weight: var(--font-weight-bold);
+
+    color: var(--color-primary);
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   16. HAPPY CUSTOMERS
+   ========================================================= */
+
+.testimonials-section {
+    padding: 40px 0 64px;
+}
+
+.testimonials-header {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 24px;
+}
+
+.testimonials-title {
+    margin: 0;
+
+    font-size: var(--heading-section);
+
+    font-weight: var(--font-weight-bold);
+
+    text-transform: uppercase;
+}
+
+.testimonials-arrows {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.testimonial-arrow {
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    background: transparent;
+
+    font-size: 18px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   17. TESTIMONIAL CARDS
+   ========================================================= */
+
+.testimonials-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 16px;
+}
+
+.testimonial-card {
+    min-height: 170px;
+
+    padding: 20px;
+
+    background: var(--color-secondary);
+
+    border: 1px solid var(--color-border);
+
+    border-radius: var(--radius-md);
+}
+
+.testimonial-rating {
+    margin-bottom: 12px;
+
+    font-size: 13px;
+
+    letter-spacing: 1px;
+}
+
+.testimonial-name {
+    margin: 0 0 8px;
+
+    font-size: 14px;
+
+    font-weight: var(--font-weight-bold);
+}
+
+.testimonial-name::after {
+    content: " ✓";
+
+    font-size: 11px;
+
+    font-weight: var(--font-weight-bold);
+}
+
+.testimonial-text {
+    margin: 0;
+
+    color: var(--color-text-light);
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   18. NEWSLETTER
+   ========================================================= */
+
+.newsletter {
+    width: 100%;
+
+    padding: 24px 32px;
+
+    background: var(--color-primary);
+
+    color: var(--color-secondary);
+
+    border-radius: var(--radius-md);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 30px;
+}
+
+.newsletter-content {
+    max-width: 480px;
+}
+
+.newsletter-title {
+    margin: 0;
+
+    font-size: 24px;
+
+    line-height: 1.1;
+
+    font-weight: var(--font-weight-bold);
+
+    text-transform: uppercase;
+}
+
+.newsletter-form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    width: 360px;
+}
+
+.newsletter-input {
+    width: 100%;
+
+    height: 42px;
+
+    padding: 0 16px;
+
+    border: none;
+
+    border-radius: 24px;
+
+    outline: none;
+
+    font-size: 12px;
+}
+
+.newsletter-button {
+    width: 100%;
+
+    height: 42px;
+
+    border: none;
+
+    border-radius: 24px;
+
+    background: var(--color-secondary);
+
+    color: var(--color-primary);
+
+    font-size: 12px;
+
+    font-weight: var(--font-weight-semibold);
+
+    cursor: pointer;
+
+    transition: var(--transition-normal);
+}
+
+.newsletter-button:hover {
+    opacity: 0.85;
+}
+
+
+/* =========================================================
+   19. FOOTER
+   ========================================================= */
+
+.footer {
+    padding: 56px 0 24px;
+
+    background: #f2f0f1;
+}
+
+.footer-top {
+    display: grid;
+
+    grid-template-columns: 1.5fr repeat(4, 1fr);
+
+    gap: 40px;
+
+    padding-bottom: 40px;
+}
+
+.footer-brand {
+    max-width: 220px;
+}
+
+.footer-logo {
+    margin-bottom: 16px;
+
+    font-size: 24px;
+
+    font-weight: var(--font-weight-black);
+}
+
+.footer-description {
+    color: var(--color-text-light);
+
+    font-size: 12px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   20. FOOTER SOCIAL
+   ========================================================= */
+
+.footer-social {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.footer-social a {
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: var(--color-secondary);
+
+    border: 1px solid var(--color-border);
+
+    border-radius: 50%;
+
+    color: var(--color-primary);
+
+    font-size: 12px;
+
+    text-decoration: none;
+
+    transition: var(--transition-fast);
+}
+
+.footer-social a:hover {
+    background: var(--color-primary);
+
+    color: var(--color-secondary);
+}
+
+
+/* =========================================================
+   21. FOOTER COLUMNS
+   ========================================================= */
+
+.footer-column h4 {
+    margin: 0 0 18px;
+
+    font-size: 12px;
+
+    font-weight: var(--font-weight-bold);
+
+    text-transform: uppercase;
+}
+
+.footer-column ul {
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.footer-column li {
+    margin-bottom: 12px;
+}
+
+.footer-column a {
+    color: var(--color-text-light);
+
+    font-size: 11px;
+
+    text-decoration: none;
+
+    transition: var(--transition-fast);
+}
+
+.footer-column a:hover {
+    color: var(--color-primary);
+}
+
+
+/* =========================================================
+   22. FOOTER BOTTOM
+   ========================================================= */
+
+.footer-bottom {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding-top: 20px;
+
+    border-top: 1px solid var(--color-border);
+}
+
+.footer-copyright {
+    margin: 0;
+
+    color: var(--color-text-light);
+
+    font-size: 10px;
+}
+
+.payment-methods {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+}
+
+.payment-method {
+    min-width: 38px;
+
+    height: 24px;
+
+    padding: 4px 6px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: var(--color-secondary);
+
+    border: 1px solid var(--color-border);
+
+    border-radius: 4px;
+
+    font-size: 8px;
+
+    font-weight: var(--font-weight-bold);
+}
+
+
+/* =========================================================
+   23. TABLET
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+    :root {
+        --container-padding: 16px;
+
+        --heading-main: 40px;
+        --heading-section: 25px;
+
+        --product-image-height: 240px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .dress-style {
+        padding: 30px;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-top {
+        grid-template-columns: 1.5fr repeat(2, 1fr);
+    }
+}
+
+
+/* =========================================================
+   24. MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    :root {
+        --container-padding: 16px;
+
+        --heading-main: 32px;
+        --heading-section: 22px;
+
+        --product-image-height: 170px;
+    }
+
+
+    /* HERO */
+
+    .hero-title {
+        font-size: var(--heading-main);
+    }
+
+    .hero-text {
+        font-size: var(--font-sm);
+    }
+
+
+    /* STATS */
+
+    .stats {
+        gap: var(--space-4);
+    }
+
+    .stat-number {
+        font-size: var(--font-lg);
+    }
+
+    .stat-text {
+        font-size: 9px;
+    }
+
+
+    /* PRODUCTS */
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: var(--space-3);
+    }
+
+    .product-name {
+        font-size: 11px;
+    }
+
+    .product-price {
+        font-size: 13px;
+    }
+
+
+    /* BRAND */
+
+    .brand-name {
+        font-size: var(--font-md);
+    }
+
+
+    /* BROWSE DRESS STYLE */
+
+    .dress-style-section {
+        padding: 32px 0;
+    }
+
+    .dress-style {
+        padding: 20px;
+
+        border-radius: var(--radius-lg);
+    }
+
+    .dress-style-grid {
+        grid-template-columns: 1fr 1fr;
+
+        grid-template-rows: repeat(2, 150px);
+
+        gap: 8px;
+    }
+
+    .dress-style-card {
+        height: 150px;
+
+        border-radius: 8px;
+    }
+
+    .dress-style-title {
+        top: 10px;
+        left: 12px;
+
+        font-size: 12px;
+    }
+
+
+    /* TESTIMONIALS */
+
+    .testimonials-section {
+        padding: 32px 0;
+    }
+
+    .testimonials-title {
+        font-size: 20px;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+    }
+
+    .testimonial-card {
+        min-height: 140px;
+
+        padding: 16px;
+    }
+
+    .testimonial-text {
+        font-size: 11px;
+    }
+
+
+    /* NEWSLETTER */
+
+    .newsletter {
+        padding: 20px;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 18px;
+
+        border-radius: 12px;
+    }
+
+    .newsletter-content {
+        max-width: 100%;
+    }
+
+    .newsletter-title {
+        font-size: 20px;
+    }
+
+    .newsletter-form {
+        width: 100%;
+    }
+
+
+    /* FOOTER */
+
+    .footer {
+        padding: 36px 0 20px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr 1fr;
+
+        gap: 28px 20px;
+
+        padding-bottom: 28px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+
+        max-width: 100%;
+    }
+
+    .footer-logo {
+        font-size: 22px;
+    }
+
+    .footer-column h4 {
+        font-size: 11px;
+    }
+
+    .footer-column a {
+        font-size: 10px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+
+        gap: 16px;
+
+        text-align: center;
+    }
+
+    .payment-methods {
+        justify-content: center;
+    }
+}
+
+
+/* =========================================================
+   25. SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .product-grid {
+        gap: 10px;
+    }
+
+    .product-image {
+        height: 150px;
+    }
+
+    .section-title {
+        font-size: 20px;
+    }
+
+    .hero-title {
+        font-size: 28px;
+    }
+
+
+    /* DRESS STYLE */
+
+    .dress-style {
+        padding: 12px;
+    }
+
+    .dress-style-grid {
+        grid-template-rows: repeat(2, 125px);
+    }
+
+    .dress-style-card {
+        height: 125px;
+    }
+
+    .dress-style-title {
+        font-size: 11px;
+    }
+
+
+    /* NEWSLETTER */
+
+    .newsletter-title {
+        font-size: 18px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-top {
+        grid-template-columns: 1fr 1fr;
+    }
+}
