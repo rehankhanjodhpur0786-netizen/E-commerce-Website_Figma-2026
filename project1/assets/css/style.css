@@ -1,0 +1,574 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #a6a6a6;
+    color: #000;
+}
+
+.page {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    background: #fff;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    height: 54px;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    gap: 35px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    white-space: nowrap;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #111;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.search-box {
+    margin-left: auto;
+    width: 340px;
+    height: 36px;
+    background: #f0f0f0;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    gap: 8px;
+}
+
+.search-box span {
+    font-size: 18px;
+    color: #777;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 12px;
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 17px;
+}
+
+
+/* =========================
+   MOBILE HEADER
+========================= */
+
+.mobile-header {
+    display: none;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 663px;
+    background: #f2f0f1;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    width: 50%;
+    padding: 95px 0 50px 80px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 62px;
+    line-height: 0.95;
+    font-weight: 900;
+    letter-spacing: -3px;
+}
+
+.hero-content p {
+    width: 480px;
+    margin-top: 28px;
+    color: #666;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.shop-btn {
+    margin-top: 28px;
+    width: 210px;
+    height: 52px;
+    border: none;
+    border-radius: 28px;
+    background: #000;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.shop-btn:hover {
+    opacity: 0.85;
+}
+
+
+/* =========================
+   HERO IMAGE
+========================= */
+
+.hero-image {
+    width: 50%;
+    height: 663px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+
+/* STARS */
+
+.star {
+    position: absolute;
+    font-size: 70px;
+    color: #000;
+}
+
+.star-one {
+    top: 120px;
+    right: 70px;
+}
+
+.star-two {
+    top: 315px;
+    left: 15px;
+    font-size: 40px;
+}
+
+
+/* =========================
+   STATISTICS
+========================= */
+
+.stats {
+    display: flex;
+    margin-top: 55px;
+    gap: 45px;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat strong {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.stat span {
+    margin-top: 5px;
+    font-size: 12px;
+    color: #666;
+}
+
+
+/* =========================
+   BRANDS
+========================= */
+
+.brands {
+    height: 105px;
+    background: #000;
+    color: #fff;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    padding: 0 70px;
+}
+
+.brands div {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.brands div:nth-child(2) {
+    font-weight: 400;
+}
+
+.brands div:nth-child(3) {
+    font-family: Georgia, serif;
+}
+
+.brands div:nth-child(4) {
+    font-family: Georgia, serif;
+    font-weight: 900;
+}
+
+.brands div:nth-child(5) {
+    font-family: Arial, sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+}
+
+
+/* =========================
+   NEW ARRIVALS
+========================= */
+
+.new-arrivals {
+    padding: 55px 70px 80px;
+    background: #fff;
+}
+
+.new-arrivals h2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 35px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    height: 300px;
+    background: #f0f0f0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.product-image {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* SIMPLE PRODUCT PLACEHOLDERS */
+
+.shirt {
+    width: 120px;
+    height: 140px;
+    background: #222;
+    border-radius: 10px 10px 20px 20px;
+    position: relative;
+}
+
+.shirt::before,
+.shirt::after {
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 70px;
+    background: inherit;
+    top: 0;
+}
+
+.shirt::before {
+    left: -35px;
+    transform: rotate(30deg);
+    border-radius: 10px;
+}
+
+.shirt::after {
+    right: -35px;
+    transform: rotate(-30deg);
+    border-radius: 10px;
+}
+
+.shirt.red {
+    background: #4a2632;
+}
+
+.shirt.orange {
+    background: #542b16;
+}
+
+.jeans {
+    width: 100px;
+    height: 180px;
+    background: #172b43;
+    border-radius: 8px;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1000px) {
+
+    .header {
+        padding: 0 20px;
+        gap: 18px;
+    }
+
+    .navigation {
+        gap: 12px;
+    }
+
+    .search-box {
+        width: 230px;
+    }
+
+    .hero-content {
+        padding-left: 40px;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .hero-content p {
+        width: 90%;
+    }
+
+    .stats {
+        gap: 20px;
+    }
+
+    .stat strong {
+        font-size: 23px;
+    }
+
+    .brands {
+        padding: 0 25px;
+    }
+
+    .brands div {
+        font-size: 21px;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    body {
+        background: #fff;
+    }
+
+    .page {
+        width: 100%;
+    }
+
+    /* Desktop header hide */
+
+    .header {
+        display: none;
+    }
+
+    /* Mobile header */
+
+    .mobile-header {
+        height: 52px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 18px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .mobile-header .logo {
+        font-size: 16px;
+    }
+
+    .menu-icon {
+        font-size: 20px;
+    }
+
+    .mobile-icons {
+        display: flex;
+        gap: 12px;
+        font-size: 17px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .hero-content {
+        width: 100%;
+        padding: 35px 20px 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+        line-height: 0.95;
+        letter-spacing: -2px;
+    }
+
+    .hero-content p {
+        width: 100%;
+        font-size: 12px;
+        line-height: 1.5;
+        margin-top: 18px;
+    }
+
+    .shop-btn {
+        width: 100%;
+        height: 45px;
+        margin-top: 20px;
+        font-size: 13px;
+    }
+
+
+    /* MOBILE STATS */
+
+    .stats {
+        margin-top: 25px;
+        display: flex;
+        justify-content: space-between;
+        gap: 5px;
+    }
+
+    .stat {
+        align-items: center;
+        text-align: center;
+    }
+
+    .stat strong {
+        font-size: 17px;
+    }
+
+    .stat span {
+        font-size: 8px;
+    }
+
+
+    /* MOBILE IMAGE */
+
+    .hero-image {
+        width: 100%;
+        height: 390px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center bottom;
+    }
+
+    .star {
+        font-size: 45px;
+    }
+
+    .star-one {
+        top: 25px;
+        right: 20px;
+    }
+
+    .star-two {
+        top: 180px;
+        left: 15px;
+        font-size: 28px;
+    }
+
+
+    /* BRANDS */
+
+    .brands {
+        height: 85px;
+        padding: 0 15px;
+        gap: 13px;
+        overflow: hidden;
+    }
+
+    .brands div {
+        font-size: 15px;
+        white-space: nowrap;
+    }
+
+    .brands div:nth-child(5) {
+        font-size: 12px;
+    }
+
+
+    NEW ARRIVALS
+
+    .new-arrivals {
+        padding: 30px 15px 50px;
+    }
+
+    .new-arrivals h2 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .product-card {
+        height: 190px;
+    }
+
+    .shirt {
+        width: 70px;
+        height: 90px;
+    }
+
+    .jeans {
+        width: 60px;
+        height: 110px;
+    }
+}

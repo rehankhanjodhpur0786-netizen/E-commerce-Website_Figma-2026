@@ -1,0 +1,211 @@
+/* ==========================================================================
+   Project: SHOP.CO - Comprehensive Design System (All Pages)
+   File: assets/css/theme.css
+   ========================================================================== */
+
+/* 1. BRAND FONTS IMPORT */
+@import url('https://googleapis.com');
+
+:root {
+    /* ---  SYSTEM COLORS (Homepage & Detail Page) --- */
+    --primary-black: #000000;       
+    --bg-light-grey: #F2F0F1;       
+    --bg-white: #FFFFFF;           
+    --border-color: rgba(0, 0, 0, 0.1); 
+    
+    /* ---  TYPOGRAPHY COLORS --- */
+    --text-dark: #000000;           
+    --text-muted: #606060;          
+    --text-white: #FFFFFF;              
+    /* ---  ACCENTS & BADGES --- */
+    --accent-yellow: #FFC633;       
+    --accent-red: #FF3333;         
+    --accent-green: #01AB31;        
+
+    /* ---  INTERACTIVE FILTER COLORS (Category Page) --- */
+    --filter-green: #00C12B;
+    --filter-red: #F51111;
+    --filter-yellow: #F5DD11;
+    --filter-orange: #F57911;
+    --filter-cyan: #11F5E8;
+    --filter-blue: #1134F5;
+    --filter-purple: #A711F5;
+    --filter-pink: #F511A1;
+
+    /* ---  SHAPES & CORNERS --- */
+    --radius-pill: 62px;            
+    --radius-card: 20px;            
+    --radius-sm: 8px;               
+    
+    /* ---  SPACING TOKENS --- */
+    --space-xs: 0.5rem;             /* 8px */
+    --space-sm: 1rem;               /* 16px */
+    --space-md: 1.5rem;             /* 24px */
+    --space-lg: 3rem;               /* 48px */
+    --space-xl: 6rem;               /* 96px */
+
+    /* ---  GLOBAL TRANSITION --- */
+    --transition-smooth: all 0.3s ease-in-out;
+}
+
+/* ==========================================================================
+   2. GLOBAL RESET & BASE RULES
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-white);
+    color: var(--text-dark);
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+/* HTML Elements Reset */
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition-smooth);
+    display: inline-block;
+}
+
+button {
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    border: none;
+    background: none;
+    transition: var(--transition-smooth);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    height: auto;
+}
+
+input, select, textarea {
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+    border: none;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+/* ==========================================================================
+   3. COMMON CORE UI COMPONENTS (Reused on All Pages)
+   ========================================================================== */
+
+/* Layout Wrapper */
+.container {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* ---  BUTTONS SYSTEM --- */
+/* Black Pill Button (Primary) */
+.btn-primary {
+    background-color: var(--primary-black);
+    color: var(--text-white);
+    padding: 1rem 3.5rem;
+    border-radius: var(--radius-pill);
+    font-weight: 500;
+    font-size: 1rem;
+    text-align: center;
+    border: 1px solid var(--primary-black);
+}
+.btn-primary:hover {
+    background-color: transparent;
+    color: var(--text-dark);
+}
+
+/* White/Outline Pill Button (Secondary) */
+.btn-secondary {
+    background-color: transparent;
+    color: var(--text-dark);
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border-color);
+    font-weight: 500;
+    text-align: center;
+}
+.btn-secondary:hover {
+    background-color: var(--primary-black);
+    color: var(--text-white);
+    border-color: var(--primary-black);
+}
+
+/* ---  BADGES & TAGS --- */
+/* Discount Badge (Red) */
+.badge-discount {
+    background-color: rgba(255, 51, 51, 0.1);
+    color: var(--accent-red);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-pill);
+    font-weight: 500;
+    font-size: 0.75rem;
+}
+
+/* Size/Filter Selection Tags */
+.tag-pill {
+    background-color: var(--bg-light-grey);
+    color: var(--text-muted);
+    padding: 0.6rem 1.2rem;
+    border-radius: var(--radius-pill);
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+.tag-pill.active {
+    background-color: var(--primary-black);
+    color: var(--text-white);
+}
+
+/* ---  RATINGS SYSTEM --- */
+.rating-stars {
+    display: flex;
+    gap: 4px;
+    color: var(--accent-yellow);
+    font-size: 1.2rem;
+}
+.rating-value {
+    color: var(--text-dark);
+    font-size: 0.875rem;
+    font-weight: 400;
+}
+.rating-value span {
+    color: var(--text-muted);
+}
+
+/* ---  TYPOGRAPHY UTILITIES --- */
+.section-title {
+    font-size: 3rem; /* 48px */
+    font-weight: 800;
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: -1px;
+    margin-bottom: var(--space-lg);
+}
+
+/* Responsive Font Sizes Setup */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 2rem;
+        margin-bottom: var(--space-md);
+    }
+    .btn-primary {
+        padding: 0.85rem 2rem;
+        width: 100%; 
+    }
+}
